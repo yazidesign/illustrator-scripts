@@ -9,7 +9,7 @@
 
 
 var sMS = "January,February,March,April,May,June,July,August,September,October,November,December";
-var sDS = "mon,tue,wed,thu,fri,sat,sun";
+var sDS = "sun;mon,tue,wed,thu,fri,sat,sun";
 var sHS = "1/1,8/3,1/5,25/12";
 
 
